@@ -1,0 +1,12 @@
+,algorithm,learning_rate,n_estimators,activation,alpha,hidden_layer_sizes,solver,criterion,max_depth,min_samples_leaf,min_samples_split,max_features,subsample,metric,n_neighbors,weights,num_leaves,C,penalty,gamma,kernel
+AdaBoost,SAMME,0.1,200,,,,,,,,,,,,,,,,,,
+ANN,,,,relu,0.001,"(100,)",adam,,,,,,,,,,,,,,
+DecisionTree,,,,,,,,entropy,5,2,2,,,,,,,,,,
+ExtraTree,,,200.0,,,,,,10.0,,2.0,,,,,,,,,,
+GBM,,0.05,100.0,,,,,,5.0,,,,0.8,,,,,,,,
+KNN,,,,,,,,,,,,,,euclidean,3,distance,,,,,
+LightGBM,,0.1,100.0,,,,,,3.0,,,,,,,,31.0,,,,
+LogisticRegression,,,,,,,lbfgs,,,,,,,,,,,0.1,l2,,
+RandomForest,,,200,,,,,,10,,2,sqrt,,,,,,,,,
+SVM,,,,,,,,,,,,,,,,,,1,,scale,linear
+XGBoost,,0.1,200.0,,,,,,5.0,,,,0.8,,,,,,,,

@@ -1,0 +1,84 @@
+================================================================================
+模型训练报告
+================================================================================
+训练时间: 2025-08-04 14:36:02
+交叉验证折数: 5
+
+模型性能排名（按CV AUC分数）:
+--------------------------------------------------
+1. KNN                  - AUC: 0.7906 (+/- 0.0786)
+2. SVM                  - AUC: 0.7867 (+/- 0.0653)
+3. ExtraTree            - AUC: 0.7761 (+/- 0.1221)
+4. ANN                  - AUC: 0.7511 (+/- 0.1013)
+5. LightGBM             - AUC: 0.7500 (+/- 0.0919)
+6. LogisticRegression   - AUC: 0.7289 (+/- 0.1295)
+7. RandomForest         - AUC: 0.7267 (+/- 0.1022)
+8. XGBoost              - AUC: 0.7233 (+/- 0.0629)
+9. AdaBoost             - AUC: 0.7144 (+/- 0.0533)
+10. GBM                  - AUC: 0.7122 (+/- 0.0773)
+11. DecisionTree         - AUC: 0.7061 (+/- 0.0900)
+
+最佳参数:
+--------------------------------------------------
+
+AdaBoost:
+  algorithm: SAMME
+  learning_rate: 0.1
+  n_estimators: 200
+
+ANN:
+  activation: relu
+  alpha: 0.001
+  hidden_layer_sizes: (100,)
+  solver: adam
+
+DecisionTree:
+  criterion: entropy
+  max_depth: 5
+  min_samples_leaf: 2
+  min_samples_split: 2
+
+ExtraTree:
+  max_depth: 10
+  max_features: None
+  min_samples_split: 2
+  n_estimators: 200
+
+GBM:
+  learning_rate: 0.05
+  max_depth: 5
+  n_estimators: 100
+  subsample: 0.8
+
+KNN:
+  metric: euclidean
+  n_neighbors: 3
+  weights: distance
+
+LightGBM:
+  learning_rate: 0.1
+  max_depth: 3
+  n_estimators: 100
+  num_leaves: 31
+
+LogisticRegression:
+  C: 0.1
+  penalty: l2
+  solver: lbfgs
+
+RandomForest:
+  max_depth: 10
+  max_features: sqrt
+  min_samples_split: 2
+  n_estimators: 200
+
+SVM:
+  C: 1
+  gamma: scale
+  kernel: linear
+
+XGBoost:
+  learning_rate: 0.1
+  max_depth: 5
+  n_estimators: 200
+  subsample: 0.8
